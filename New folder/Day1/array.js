@@ -1,0 +1,10 @@
+let fruits=['apple','orange','cherry']
+console.log(fruits)
+fruits.push('kiwi')
+console.log(fruits)
+fruits.pop()
+console.log(fruits)
+fruits.unshift("mango")
+console.log(fruits)
+fruits.shift()
+console.log(fruits)
